@@ -1,12 +1,12 @@
 {
- "updated": "2026-10-24",
+ "updated": "2026-12-06",
  "stats": {
-  "citations": 51864,
-  "citations_since": 30393,
-  "h": 75,
-  "h_since": 61,
-  "i10": 214,
-  "i10_since": 174
+  "citations": 53331,
+  "citations_since": 31732,
+  "h": 76,
+  "h_since": 63,
+  "i10": 217,
+  "i10_since": 178
  },
  "since": 2021,
  "citations_per_year": [
@@ -20,11 +20,11 @@
   },
   {
    "year": 2012,
-   "citations": 526
+   "citations": 527
   },
   {
    "year": 2013,
-   "citations": 981
+   "citations": 985
   },
   {
    "year": 2014,
@@ -36,50 +36,74 @@
   },
   {
    "year": 2016,
-   "citations": 2187
+   "citations": 2193
   },
   {
    "year": 2017,
-   "citations": 2609
+   "citations": 2620
   },
   {
    "year": 2018,
-   "citations": 3078
+   "citations": 3091
   },
   {
    "year": 2019,
-   "citations": 3495
+   "citations": 3512
   },
   {
    "year": 2020,
-   "citations": 3623
+   "citations": 3630
   },
   {
    "year": 2021,
-   "citations": 3992
+   "citations": 3999
   },
   {
    "year": 2022,
-   "citations": 3928
+   "citations": 3948
   },
   {
    "year": 2023,
-   "citations": 4392
+   "citations": 4407
   },
   {
    "year": 2024,
-   "citations": 5389
+   "citations": 5394
   },
   {
    "year": 2025,
-   "citations": 6818
+   "citations": 6888
   },
   {
    "year": 2026,
-   "citations": 5843
+   "citations": 7058
   }
  ],
  "papers": [
+  {
+   "key": "smith2026another",
+   "title": "Another Side: A Proposed Approach for Interactor-Centric IDN Analysis",
+   "year": 2026,
+   "venue": "Other conferences",
+   "cites": 0,
+   "workshop": false
+  },
+  {
+   "key": "smith2026practice",
+   "title": "The Practice Paradox: How Practice Negatively Impacts Players' Time-to-Quit and Frustration in Challenging Game Sections",
+   "year": 2026,
+   "venue": "PACM HCI (CHI PLAY)",
+   "cites": 0,
+   "workshop": false
+  },
+  {
+   "key": "randelshofer2026glimpse",
+   "title": "Theory, Experience, and Instinct: A Glimpse Into AAA Game Processes and How UX Leaders Navigate Pre-Production",
+   "year": 2026,
+   "venue": "PACM HCI (CHI PLAY)",
+   "cites": 0,
+   "workshop": false
+  },
   {
    "key": "Kukshinov2026traits",
    "title": "User traits mosaic: Understanding the multifaceted landscape of social VR users",
@@ -101,7 +125,7 @@
    "title": "Rushed by Discomfort, Trapped by Immersion: Users' Experiences and Responses to Privacy Deceptive Design in Commercial VR Applications",
    "year": 2026,
    "venue": "DIS",
-   "cites": 1,
+   "cites": 2,
    "workshop": false
   },
   {
@@ -109,7 +133,7 @@
    "title": "Widespread yet Unreliable: A Systematic Analysis of the Use of Presence Questionnaires",
    "year": 2026,
    "venue": "Interacting with Computers",
-   "cites": 26,
+   "cites": 32,
    "workshop": false
   },
   {
@@ -141,7 +165,7 @@
    "title": "Introducing the INSPIRE Framework: Guidelines From Expert Librarians for Search and Selection in HCI Literature",
    "year": 2026,
    "venue": "Interacting with Computers",
-   "cites": 11,
+   "cites": 12,
    "workshop": false
   },
   {
@@ -149,7 +173,7 @@
    "title": "Dialogs with GenAI NPCs: Exploring Player Interactions with Speech Agents in a VR Game",
    "year": 2026,
    "venue": "IJHCI",
-   "cites": 7,
+   "cites": 12,
    "workshop": false
   },
   {
@@ -187,9 +211,17 @@
   {
    "key": "hadan2025who",
    "title": "Who is Responsible When AI Fails? Mapping Causes, Entities, and Consequences of AI Privacy and Ethical Incidents",
-   "year": 2025,
+   "year": 2026,
    "venue": "IJHCI",
-   "cites": 18,
+   "cites": 22,
+   "workshop": false
+  },
+  {
+   "key": "herren2025exerg",
+   "title": "Exergame (ExerG)-Based Physical-Cognitive Training for Rehabilitation in Adults With Motor and Balance Impairments: Usability Study",
+   "year": 2025,
+   "venue": "Other journals",
+   "cites": 17,
    "workshop": false
   },
   {
@@ -205,7 +237,7 @@
    "title": "ExerCube vs. Virtual Reality: A Comparative Study of Exergame Technologies for Older Adults",
    "year": 2025,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 8,
+   "cites": 11,
    "workshop": false
   },
   {
@@ -213,7 +245,7 @@
    "title": "Collective Embodiment, or the Social Nature of the Sense of Embodiment in Social VR",
    "year": 2025,
    "venue": "Other conferences",
-   "cites": 5,
+   "cites": 6,
    "workshop": false
   },
   {
@@ -221,13 +253,13 @@
    "title": "Seeing is Not Thinking: Testing Capabilities of VR to Promote Perspective-Taking",
    "year": 2025,
    "venue": "Other journals",
-   "cites": 7,
+   "cites": 9,
    "workshop": false
   },
   {
    "key": "kukshinov2025walking",
    "title": "Walking into the Unknown: Manipulating Knowledge of the External Environment to Promote Presence in VR",
-   "year": 2025,
+   "year": 2026,
    "venue": "IJHCI",
    "cites": 2,
    "workshop": false
@@ -245,7 +277,7 @@
    "title": "Shaping the Future of Games in Society: Insights from a Dagstuhl Perspectives Workshop",
    "year": 2025,
    "venue": "Other journals",
-   "cites": 0,
+   "cites": 1,
    "workshop": false
   },
   {
@@ -269,7 +301,7 @@
    "title": "Designing Biofeedback Board Games: The Impact of Heart Rate on Player Experience",
    "year": 2025,
    "venue": "CHI",
-   "cites": 7,
+   "cites": 8,
    "workshop": false
   },
   {
@@ -277,7 +309,7 @@
    "title": "From solo to social: exploring the dynamics of player cooperation in a co-located cooperative Exergame",
    "year": 2025,
    "venue": "CHI",
-   "cites": 16,
+   "cites": 19,
    "workshop": false
   },
   {
@@ -285,7 +317,7 @@
    "title": "Let’s talk games: An expert exploration of speech interaction with NPCs",
    "year": 2025,
    "venue": "IJHCI",
-   "cites": 37,
+   "cites": 40,
    "workshop": false
   },
   {
@@ -293,7 +325,7 @@
    "title": "Comprehending the crypto-curious: how investors and inexperienced potential investors perceive and practice cryptocurrency trading",
    "year": 2024,
    "venue": "IJHCI",
-   "cites": 29,
+   "cites": 30,
    "workshop": false
   },
   {
@@ -301,7 +333,7 @@
    "title": "Computer-based deceptive game design in commercial virtual reality games: a preliminary investigation",
    "year": 2024,
    "venue": "CHI PLAY Companion",
-   "cites": 7,
+   "cites": 8,
    "workshop": false
   },
   {
@@ -309,7 +341,7 @@
    "title": "Culture Clash: When Deceptive Design Meets Diverse Player Expectations",
    "year": 2024,
    "venue": "CHI PLAY Companion",
-   "cites": 5,
+   "cites": 8,
    "workshop": false
   },
   {
@@ -317,7 +349,7 @@
    "title": "Deceived by immersion: A systematic analysis of deceptive design in extended reality",
    "year": 2024,
    "venue": "Other journals",
-   "cites": 42,
+   "cites": 46,
    "workshop": false
   },
   {
@@ -325,7 +357,7 @@
    "title": "From Motivating to Manipulative: The Use of Deceptive Design in a Game's Free-to-Play Transition",
    "year": 2024,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 32,
+   "cites": 37,
    "workshop": false
   },
   {
@@ -341,7 +373,7 @@
    "title": "Privacy in immersive extended reality: Exploring user perceptions, concerns, and coping strategies",
    "year": 2024,
    "venue": "CHI",
-   "cites": 66,
+   "cites": 73,
    "workshop": false
   },
   {
@@ -349,7 +381,7 @@
    "title": "The great AI witch hunt: Reviewers’ perception and (Mis) conception of generative AI in research writing",
    "year": 2024,
    "venue": "Computers in Human Behavior",
-   "cites": 100,
+   "cites": 102,
    "workshop": false
   },
   {
@@ -357,7 +389,7 @@
    "title": "The Jade Gateway to Exergaming: How Socio-Cultural Factors Shape Exergaming Among East Asian Older Adults",
    "year": 2024,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 11,
+   "cites": 12,
    "workshop": false
   },
   {
@@ -365,7 +397,7 @@
    "title": "Sora OpenAI's Prelude: Social Media Perspectives on Sora OpenAI and the Future of AI Video Generation",
    "year": 2024,
    "venue": "Preprint",
-   "cites": 31,
+   "cites": 34,
    "workshop": true
   },
   {
@@ -373,7 +405,7 @@
    "title": "Juicy audio: Audio designers' conceptualization of the term in video games",
    "year": 2024,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 11,
+   "cites": 13,
    "workshop": false
   },
   {
@@ -381,7 +413,7 @@
    "title": "Born to run, programmed to play: Mapping the extended reality exergames landscape",
    "year": 2024,
    "venue": "CHI",
-   "cites": 69,
+   "cites": 74,
    "workshop": false
   },
   {
@@ -389,7 +421,7 @@
    "title": "Uncovering the theoretical basis of user types: An empirical analysis and critical discussion of user typologies in research on tailored gameful design",
    "year": 2024,
    "venue": "IJHCS",
-   "cites": 40,
+   "cites": 42,
    "workshop": false
   },
   {
@@ -405,7 +437,7 @@
    "title": "\"Never The Same\": Systematic Analysis of the Methodological Issues in the Presence Studies That Employ Questionnaires",
    "year": 2024,
    "venue": "CHI EA",
-   "cites": 8,
+   "cites": 9,
    "workshop": false
   },
   {
@@ -421,7 +453,7 @@
    "title": "Experiential disparities in social VR: uncovering power dynamics and inequality",
    "year": 2024,
    "venue": "Frontiers",
-   "cites": 26,
+   "cites": 30,
    "workshop": false
   },
   {
@@ -429,7 +461,7 @@
    "title": "Ten Years of CHI PLAY: A Panel on the Past, Present, and Future of the Conference",
    "year": 2024,
    "venue": "CHI PLAY Companion",
-   "cites": 0,
+   "cites": 1,
    "workshop": false
   },
   {
@@ -437,7 +469,7 @@
    "title": "ChatGPT in education: A blessing or a curse? A qualitative study exploring early adopters’ utilization and perceptions",
    "year": 2024,
    "venue": "Computers in Human Behavior",
-   "cites": 641,
+   "cites": 673,
    "workshop": false
   },
   {
@@ -453,7 +485,7 @@
    "title": "User experience research and design in video games",
    "year": 2024,
    "venue": "CHI EA",
-   "cites": 2,
+   "cites": 1,
    "workshop": false
   },
   {
@@ -461,7 +493,7 @@
    "title": "An umbrella review of reporting quality in CHI systematic reviews: guiding questions and best practices for HCI",
    "year": 2024,
    "venue": "TOCHI",
-   "cites": 29,
+   "cites": 32,
    "workshop": false
   },
   {
@@ -493,7 +525,7 @@
    "title": "Never skip leg day again: Training the lower body with vertical jumps in a virtual reality exergame",
    "year": 2023,
    "venue": "CHI",
-   "cites": 54,
+   "cites": 59,
    "workshop": false
   },
   {
@@ -509,7 +541,7 @@
    "title": "Exploring User Perspectives on ChatGPT: Applications, Perceptions, and Implications for AI-Integrated Education",
    "year": 2023,
    "venue": "Preprint",
-   "cites": 191,
+   "cites": 194,
    "workshop": true
   },
   {
@@ -517,7 +549,7 @@
    "title": "From points to progression: A scoping review of game elements in gamification research with a content analysis of 280 research papers",
    "year": 2023,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 79,
+   "cites": 87,
    "workshop": false
   },
   {
@@ -525,7 +557,7 @@
    "title": "Hexad-12: Developing and Validating a Short Version of the Gamification User Types Hexad Scale",
    "year": 2023,
    "venue": "CHI",
-   "cites": 84,
+   "cites": 95,
    "workshop": false
   },
   {
@@ -541,7 +573,7 @@
    "title": "User experience design and research in games",
    "year": 2023,
    "venue": "CHI EA",
-   "cites": 4,
+   "cites": 6,
    "workshop": false
   },
   {
@@ -549,7 +581,7 @@
    "title": "An ontology for modelling user'profiles and activities in gamified education",
    "year": 2023,
    "venue": "Other journals",
-   "cites": 21,
+   "cites": 22,
    "workshop": false
   },
   {
@@ -573,7 +605,7 @@
    "title": "Gamification of virtual learning environments: A narrative and user experience approach",
    "year": 2023,
    "venue": "CHI",
-   "cites": 17,
+   "cites": 18,
    "workshop": false
   },
   {
@@ -589,7 +621,7 @@
    "title": "The role of generative AI in games research",
    "year": 2023,
    "venue": "CHI PLAY Companion",
-   "cites": 3,
+   "cites": 5,
    "workshop": false
   },
   {
@@ -621,7 +653,7 @@
    "title": "Here Comes No Boom! The Lack of Sound Feedback Effects on Performance and User Experience in a Gamified Image Classification Task",
    "year": 2022,
    "venue": "CHI",
-   "cites": 20,
+   "cites": 22,
    "workshop": false
   },
   {
@@ -629,7 +661,7 @@
    "title": "“I Don’t Want To Shoot The Android”: Players Translate Real-Life Moral Intuitions to In-Game Decisions in Detroit: Become Human",
    "year": 2022,
    "venue": "CHI",
-   "cites": 25,
+   "cites": 27,
    "workshop": false
   },
   {
@@ -638,6 +670,14 @@
    "year": 2022,
    "venue": "Information systems",
    "cites": 0,
+   "workshop": false
+  },
+  {
+   "key": "nacke2022ux",
+   "title": "How to Do User Experience Research in Games",
+   "year": 2022,
+   "venue": "CHI PLAY Companion",
+   "cites": 1,
    "workshop": false
   },
   {
@@ -653,7 +693,7 @@
    "title": "Much Realistic, Such Wow! A Systematic Literature Review of Realism in Digital Games",
    "year": 2022,
    "venue": "CHI",
-   "cites": 80,
+   "cites": 86,
    "workshop": false
   },
   {
@@ -661,7 +701,7 @@
    "title": "Designing a Serious Game (Above Water) for Stigma Reduction Surrounding Mental Health: Semistructured Interview Study With Expert Participants",
    "year": 2022,
    "venue": "Other journals",
-   "cites": 25,
+   "cites": 26,
    "workshop": false
   },
   {
@@ -693,7 +733,7 @@
    "title": "miniPXI: Development and Validation of an Eleven-Item Measure of the Player Experience Inventory",
    "year": 2022,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 94,
+   "cites": 101,
    "workshop": false
   },
   {
@@ -717,7 +757,7 @@
    "title": "Communication sequences indicate team cohesion: A mixed-methods study of Ad Hoc league of legends teams",
    "year": 2022,
    "venue": "PACM HCI (CHI PLAY)",
-   "cites": 43,
+   "cites": 45,
    "workshop": false
   },
   {
@@ -725,7 +765,7 @@
    "title": "Investigating the Effects of Individual Cognitive Styles on Collaborative Gameplay",
    "year": 2021,
    "venue": "TOCHI",
-   "cites": 29,
+   "cites": 31,
    "workshop": false
   },
   {
@@ -733,7 +773,7 @@
    "title": "Feels like Team Spirit: Biometric and Strategic Interdependence in Asymmetric Multiplayer VR Games",
    "year": 2021,
    "venue": "CHI",
-   "cites": 83,
+   "cites": 87,
    "workshop": false
   },
   {
@@ -749,7 +789,7 @@
    "title": "Me, Myself, and Not-I: Self-Discrepancy Type Predicts Avatar Creation Style",
    "year": 2021,
    "venue": "Frontiers",
-   "cites": 70,
+   "cites": 74,
    "workshop": false
   },
   {
@@ -773,7 +813,7 @@
    "title": "Revealing the hotspots of educational gamification: An umbrella review",
    "year": 2021,
    "venue": "Other journals",
-   "cites": 115,
+   "cites": 119,
    "workshop": false
   },
   {
@@ -789,7 +829,7 @@
    "title": "Should gamification be personalized? A self-deterministic approach",
    "year": 2021,
    "venue": "Information systems",
-   "cites": 45,
+   "cites": 47,
    "workshop": false
   },
   {
@@ -797,7 +837,7 @@
    "title": "Better, Funner, Stronger: A Gameful Approach to Nudge People into Making Less Predictable Graphical Password Choices",
    "year": 2021,
    "venue": "CHI",
-   "cites": 42,
+   "cites": 43,
    "workshop": false
   },
   {
@@ -805,7 +845,7 @@
    "title": "A Best-Fit Framework and Systematic Review of Asymmetric Gameplay in Multiplayer Virtual Reality Games",
    "year": 2021,
    "venue": "Frontiers",
-   "cites": 45,
+   "cites": 48,
    "workshop": false
   },
   {
@@ -813,7 +853,7 @@
    "title": "Development and Validation of the Player Experience Inventory: A Scale to Measure Player Experiences at the Level of Functional and Psychosocial Consequences",
    "year": 2020,
    "venue": "IJHCS",
-   "cites": 527,
+   "cites": 570,
    "workshop": false
   },
   {
@@ -821,7 +861,7 @@
    "title": "HexArcade: Predicting Hexad User Types By Using Gameful Applications",
    "year": 2020,
    "venue": "CHI PLAY",
-   "cites": 42,
+   "cites": 43,
    "workshop": false
   },
   {
@@ -829,7 +869,7 @@
    "title": "Food Literacy While Shopping: Motivating Informed Food Purchasing Behaviour with a Situated Gameful App",
    "year": 2020,
    "venue": "CHI",
-   "cites": 66,
+   "cites": 67,
    "workshop": false
   },
   {
@@ -837,7 +877,7 @@
    "title": "Keep Calm and Ride Along: Passenger Comfort and Anxiety as Physiological Responses to Autonomous Driving Styles",
    "year": 2020,
    "venue": "CHI",
-   "cites": 176,
+   "cites": 181,
    "workshop": false
   },
   {
@@ -861,7 +901,7 @@
    "title": "Demystifying the First-Time Experience of Mobile Games: The Presence of a Tutorial Has a Positive Impact on Non-Expert Players’ Flow and Continuous-Use Intentions",
    "year": 2020,
    "venue": "Other journals",
-   "cites": 29,
+   "cites": 32,
    "workshop": false
   },
   {
@@ -885,7 +925,7 @@
    "title": "Game Atmosphere: Effects of Audiovisual Thematic Cohesion on Player Experience and Psychophysiology",
    "year": 2020,
    "venue": "CHI PLAY",
-   "cites": 61,
+   "cites": 69,
    "workshop": false
   },
   {
@@ -893,7 +933,7 @@
    "title": "The Potential Disconnect between Time Perception and Immersion: Effects of Music on VR Player Experience",
    "year": 2020,
    "venue": "CHI PLAY",
-   "cites": 41,
+   "cites": 45,
    "workshop": false
   },
   {
@@ -909,7 +949,7 @@
    "title": "Validation of User Preferences and Effects of Personalized Gamification on Task Performance",
    "year": 2020,
    "venue": "Frontiers",
-   "cites": 92,
+   "cites": 93,
    "workshop": false
   },
   {
@@ -957,7 +997,7 @@
    "title": "Older Adults' Physical Activity and Exergames: A Systematic Review",
    "year": 2019,
    "venue": "IJHCI",
-   "cites": 271,
+   "cites": 274,
    "workshop": false
   },
   {
@@ -973,7 +1013,7 @@
    "title": "Defining Gameful Experience as a Psychological State Caused by Gameplay: Replacing the Term ‘Gamefulness’ with Three Distinct Constructs",
    "year": 2019,
    "venue": "IJHCS",
-   "cites": 220,
+   "cites": 222,
    "workshop": false
   },
   {
@@ -1021,7 +1061,7 @@
    "title": "Empirical Validation of the Gamification User Types Hexad Scale in English and Spanish",
    "year": 2019,
    "venue": "IJHCS",
-   "cites": 336,
+   "cites": 351,
    "workshop": false
   },
   {
@@ -1029,7 +1069,7 @@
    "title": "\"I Don't Fit into a Single Type\": A Trait Model and Scale of Game Playing Preferences",
    "year": 2019,
    "venue": "Other conferences",
-   "cites": 132,
+   "cites": 140,
    "workshop": false
   },
   {
@@ -1037,7 +1077,7 @@
    "title": "Gameful Design Heuristics: A Gamification Inspection Tool",
    "year": 2019,
    "venue": "Other conferences",
-   "cites": 77,
+   "cites": 78,
    "workshop": false
   },
   {
@@ -1045,7 +1085,7 @@
    "title": "A pilot study of a digital skill tree in gameful education",
    "year": 2019,
    "venue": "Workshops",
-   "cites": 16,
+   "cites": 18,
    "workshop": false
   },
   {
@@ -1053,7 +1093,7 @@
    "title": "Player Characteristics and Video Game Preferences",
    "year": 2019,
    "venue": "CHI PLAY",
-   "cites": 94,
+   "cites": 97,
    "workshop": false
   },
   {
@@ -1077,7 +1117,7 @@
    "title": "Investigating the Impact of Annotation Interfaces on Player Performance in Distributed Multiplayer Games",
    "year": 2018,
    "venue": "CHI",
-   "cites": 32,
+   "cites": 33,
    "workshop": false
   },
   {
@@ -1093,7 +1133,7 @@
    "title": "Toward Understanding the Effects of Cognitive Styles on Collaboration in Multiplayer Games",
    "year": 2018,
    "venue": "CSCW",
-   "cites": 25,
+   "cites": 27,
    "workshop": false
   },
   {
@@ -1101,7 +1141,7 @@
    "title": "Information Visualisation, Gamification and Immersive Technologies in Participatory Planning",
    "year": 2018,
    "venue": "CHI EA",
-   "cites": 18,
+   "cites": 19,
    "workshop": false
   },
   {
@@ -1109,7 +1149,7 @@
    "title": "Gamification of Older Adults ' Physical Activity : An Eight-Week Study",
    "year": 2018,
    "venue": "Information systems",
-   "cites": 57,
+   "cites": 58,
    "workshop": false
   },
   {
@@ -1125,7 +1165,7 @@
    "title": "Effect of personalized gameful design on student engagement",
    "year": 2018,
    "venue": "Other conferences",
-   "cites": 138,
+   "cites": 139,
    "workshop": false
   },
   {
@@ -1141,7 +1181,7 @@
    "title": "Games and Play SIG: Engaging Small Developer Communities",
    "year": 2018,
    "venue": "CHI EA",
-   "cites": 10,
+   "cites": 11,
    "workshop": false
   },
   {
@@ -1157,7 +1197,7 @@
    "title": "Personalizing Persuasive Strategies in Gameful Systems to Gamification User Types",
    "year": 2018,
    "venue": "CHI",
-   "cites": 333,
+   "cites": 340,
    "workshop": false
   },
   {
@@ -1165,7 +1205,7 @@
    "title": "Online-only friends, real-life friends or strangers? Differential associations with passion and social capital in video game play",
    "year": 2018,
    "venue": "Computers in Human Behavior",
-   "cites": 158,
+   "cites": 161,
    "workshop": false
   },
   {
@@ -1173,7 +1213,7 @@
    "title": "Exploring the Role of Non-Player Characters and Gender in Player Identification",
    "year": 2018,
    "venue": "CHI PLAY Companion",
-   "cites": 29,
+   "cites": 30,
    "workshop": false
   },
   {
@@ -1229,7 +1269,7 @@
    "title": "A Theory of Gamification Principles Through Goal-Setting Theory",
    "year": 2018,
    "venue": "Information systems",
-   "cites": 165,
+   "cites": 166,
    "workshop": false
   },
   {
@@ -1237,7 +1277,7 @@
    "title": "Towards a Trait Model of Video Game Preferences",
    "year": 2018,
    "venue": "IJHCI",
-   "cites": 90,
+   "cites": 95,
    "workshop": false
   },
   {
@@ -1285,7 +1325,7 @@
    "title": "GazeTap: Towards Hands-Free Interaction in the Operating Room",
    "year": 2017,
    "venue": "Other conferences",
-   "cites": 62,
+   "cites": 64,
    "workshop": false
   },
   {
@@ -1301,7 +1341,7 @@
    "title": "Games User Research and Gamification in Human-Computer Interaction",
    "year": 2017,
    "venue": "Other journals",
-   "cites": 16,
+   "cites": 17,
    "workshop": false
   },
   {
@@ -1325,7 +1365,7 @@
    "title": "The maturing of gamification research",
    "year": 2017,
    "venue": "Computers in Human Behavior",
-   "cites": 870,
+   "cites": 884,
    "workshop": false
   },
   {
@@ -1341,7 +1381,7 @@
    "title": "Towards Personality-Driven Persuasive Health Games and Gamified Systems",
    "year": 2017,
    "venue": "CHI",
-   "cites": 404,
+   "cites": 408,
    "workshop": false
   },
   {
@@ -1357,7 +1397,7 @@
    "title": "The Impact of Health-Related User Interface Sounds on Player Experience",
    "year": 2017,
    "venue": "Other journals",
-   "cites": 31,
+   "cites": 33,
    "workshop": false
   },
   {
@@ -1373,7 +1413,7 @@
    "title": "Curiously Motivated: Profiling Curiosity with Self-Reports and Behaviour Metrics in the Game \"Destiny\"",
    "year": 2017,
    "venue": "CHI PLAY",
-   "cites": 31,
+   "cites": 32,
    "workshop": false
   },
   {
@@ -1397,7 +1437,7 @@
    "title": "Elements of Gameful Design Emerging from User Preferences",
    "year": 2017,
    "venue": "CHI PLAY",
-   "cites": 275,
+   "cites": 279,
    "workshop": false
   },
   {
@@ -1405,7 +1445,7 @@
    "title": "A Framework and Taxonomy of Videogame Playing Preferences",
    "year": 2017,
    "venue": "CHI PLAY",
-   "cites": 111,
+   "cites": 115,
    "workshop": false
   },
   {
@@ -1421,7 +1461,7 @@
    "title": "Recommender Systems for Personalized Gamification",
    "year": 2017,
    "venue": "Other conferences",
-   "cites": 147,
+   "cites": 152,
    "workshop": false
   },
   {
@@ -1429,7 +1469,7 @@
    "title": "Left Them 4 Dead: Perception of Humans versus Non-Player Character Teammates in Cooperative Gameplay",
    "year": 2017,
    "venue": "DIS",
-   "cites": 43,
+   "cites": 45,
    "workshop": false
   },
   {
@@ -1437,7 +1477,7 @@
    "title": "Testing Incremental Difficulty Design in Platformer Games",
    "year": 2017,
    "venue": "CHI",
-   "cites": 31,
+   "cites": 34,
    "workshop": false
   },
   {
@@ -1469,7 +1509,7 @@
    "title": "Design Strategies for Gamified Physical Activity Applications for Older Adults",
    "year": 2016,
    "venue": "Information systems",
-   "cites": 82,
+   "cites": 83,
    "workshop": false
   },
   {
@@ -1493,7 +1533,7 @@
    "title": "Lightweight Games User Research for Indies and Non-Profit Organizations",
    "year": 2016,
    "venue": "CHI EA",
-   "cites": 17,
+   "cites": 18,
    "workshop": false
   },
   {
@@ -1509,7 +1549,7 @@
    "title": "Vanishing Scares: Biofeedback Modulation of Affective Player Experiences in a Procedural Horror Game",
    "year": 2016,
    "venue": "Other journals",
-   "cites": 64,
+   "cites": 67,
    "workshop": false
   },
   {
@@ -1525,7 +1565,7 @@
    "title": "The Gamification User Types Hexad Scale",
    "year": 2016,
    "venue": "CHI PLAY",
-   "cites": 1069,
+   "cites": 1107,
    "workshop": false
   },
   {
@@ -1541,7 +1581,7 @@
    "title": "Heuristic Evaluation for Gameful Design",
    "year": 2016,
    "venue": "CHI PLAY Companion",
-   "cites": 118,
+   "cites": 121,
    "workshop": false
   },
   {
@@ -1549,7 +1589,7 @@
    "title": "\"The Collecting Itself Feels Good\": Towards Collection Interfaces for Digital Game Objects",
    "year": 2016,
    "venue": "CHI PLAY",
-   "cites": 71,
+   "cites": 74,
    "workshop": false
   },
   {
@@ -1557,7 +1597,7 @@
    "title": "Investigating the Impact of Cooperative Communication Mechanics on Player Performance in Portal 2",
    "year": 2016,
    "venue": "Other conferences",
-   "cites": 25,
+   "cites": 26,
    "workshop": false
   },
   {
@@ -1565,7 +1605,7 @@
    "title": "Design and Preliminary Validation of The Player Experience Inventory",
    "year": 2016,
    "venue": "CHI PLAY Companion",
-   "cites": 93,
+   "cites": 94,
    "workshop": false
   },
   {
@@ -1589,7 +1629,7 @@
    "title": "Player Experience",
    "year": 2016,
    "venue": "Books and chapters",
-   "cites": 187,
+   "cites": 198,
    "workshop": false
   },
   {
@@ -1597,7 +1637,7 @@
    "title": "Personalization in Serious and Persuasive Games and Gamified Interactions",
    "year": 2015,
    "venue": "CHI PLAY",
-   "cites": 111,
+   "cites": 112,
    "workshop": false
   },
   {
@@ -1605,7 +1645,7 @@
    "title": "Gamifying Research: Strategies, Opportunities, Challenges, Ethics",
    "year": 2015,
    "venue": "CHI EA",
-   "cites": 52,
+   "cites": 55,
    "workshop": false
   },
   {
@@ -1613,7 +1653,7 @@
    "title": "All about That Base: Differing Player Experiences in Video Game Genres and the Unique Case of MOBA Games",
    "year": 2015,
    "venue": "CHI",
-   "cites": 221,
+   "cites": 225,
    "workshop": false
   },
   {
@@ -1629,7 +1669,7 @@
    "title": "Games User Research and Physiological Game Evaluation",
    "year": 2015,
    "venue": "Books and chapters",
-   "cites": 83,
+   "cites": 84,
    "workshop": false
   },
   {
@@ -1637,7 +1677,7 @@
    "title": "The HEXAD Gamification User Types Questionnaire : Background and Development Process",
    "year": 2015,
    "venue": "Workshops",
-   "cites": 76,
+   "cites": 77,
    "workshop": false
   },
   {
@@ -1709,7 +1749,7 @@
    "title": "Du game design au gamefulness: d\\'efinir la gamification",
    "year": 2014,
    "venue": "Game studies",
-   "cites": 128,
+   "cites": 129,
    "workshop": false
   },
   {
@@ -1717,7 +1757,7 @@
    "title": "The Edge of Glory: The Relationship between Metacritic Scores and Player Experience",
    "year": 2014,
    "venue": "CHI PLAY",
-   "cites": 66,
+   "cites": 67,
    "workshop": false
   },
   {
@@ -1757,7 +1797,7 @@
    "title": "BrainHex: A Neurobiological Gamer Typology Survey",
    "year": 2014,
    "venue": "Entertainment Computing",
-   "cites": 560,
+   "cites": 566,
    "workshop": false
   },
   {
@@ -1773,7 +1813,7 @@
    "title": "Games and Entertainment Community SIG: Reaching beyond CHI",
    "year": 2014,
    "venue": "CHI EA",
-   "cites": 9,
+   "cites": 10,
    "workshop": false
   },
   {
@@ -1789,7 +1829,7 @@
    "title": "Fuzzy Affective Player Models: A Physiology-Based Hierarchical Clustering Method",
    "year": 2014,
    "venue": "Other conferences",
-   "cites": 16,
+   "cites": 17,
    "workshop": false
   },
   {
@@ -1837,7 +1877,7 @@
    "title": "Designing Gamification: Creating Gameful and Playful Experiences",
    "year": 2013,
    "venue": "CHI EA",
-   "cites": 314,
+   "cites": 316,
    "workshop": false
   },
   {
@@ -1853,7 +1893,7 @@
    "title": "Contextual Influences on Mobile Player Experience--A Game User Experience Model",
    "year": 2013,
    "venue": "Entertainment Computing",
-   "cites": 147,
+   "cites": 153,
    "workshop": false
   },
   {
@@ -1861,7 +1901,7 @@
    "title": "Deconstructing 'gamified' Task-Management Applications",
    "year": 2013,
    "venue": "Gamification venues",
-   "cites": 20,
+   "cites": 21,
    "workshop": false
   },
   {
@@ -1877,7 +1917,7 @@
    "title": "The Kaleidoscope of Effective Gamification: Deconstructing Gamification in Business Applications",
    "year": 2013,
    "venue": "Gamification venues",
-   "cites": 196,
+   "cites": 194,
    "workshop": false
   },
   {
@@ -1965,7 +2005,7 @@
    "title": "Full-Body Motion-Based Game Interaction for Older Adults",
    "year": 2012,
    "venue": "CHI",
-   "cites": 451,
+   "cites": 454,
    "workshop": false
   },
   {
@@ -2021,7 +2061,7 @@
    "title": "Game User Research",
    "year": 2012,
    "venue": "CHI EA",
-   "cites": 41,
+   "cites": 42,
    "workshop": false
   },
   {
@@ -2029,7 +2069,7 @@
    "title": "Player Typology in Theory and Practice",
    "year": 2011,
    "venue": "Game studies",
-   "cites": 266,
+   "cites": 270,
    "workshop": false
   },
   {
@@ -2037,7 +2077,7 @@
    "title": "From Game Design Elements to Gamefulness: Defining \"Gamification\"",
    "year": 2011,
    "venue": "MindTrek",
-   "cites": 23195,
+   "cites": 24044,
    "workshop": false
   },
   {
@@ -2045,7 +2085,7 @@
    "title": "Gamification. Using Game-Design Elements in Non-Gaming Contexts",
    "year": 2011,
    "venue": "CHI EA",
-   "cites": 4421,
+   "cites": 4470,
    "workshop": false
   },
   {
@@ -2077,7 +2117,7 @@
    "title": "The Impact of Negative Game Reviews and User Comments on Player Experience",
    "year": 2011,
    "venue": "Other conferences",
-   "cites": 48,
+   "cites": 49,
    "workshop": false
   },
   {
@@ -2085,7 +2125,7 @@
    "title": "Influencing Experience: The Effects of Reading Game Reviews on Player Experience",
    "year": 2011,
    "venue": "Entertainment Computing",
-   "cites": 38,
+   "cites": 39,
    "workshop": false
   },
   {
@@ -2101,7 +2141,7 @@
    "title": "Biofeedback Game Design: Using Direct and Indirect Physiological Control to Enhance Game Interaction",
    "year": 2011,
    "venue": "CHI",
-   "cites": 399,
+   "cites": 402,
    "workshop": false
   },
   {
@@ -2109,7 +2149,7 @@
    "title": "BrainHex: Preliminary Results from a Neurobiological Gamer Typology Survey",
    "year": 2011,
    "venue": "Entertainment Computing",
-   "cites": 223,
+   "cites": 224,
    "workshop": false
   },
   {
@@ -2125,7 +2165,7 @@
    "title": "Towards a Framework of Player Experience Research",
    "year": 2011,
    "venue": "Workshops",
-   "cites": 150,
+   "cites": 157,
    "workshop": false
   },
   {
@@ -2141,7 +2181,7 @@
    "title": "Gamification: Toward a Definition",
    "year": 2011,
    "venue": "CHI",
-   "cites": 3319,
+   "cites": 3350,
    "workshop": true
   },
   {
@@ -2149,7 +2189,7 @@
    "title": "The Neurobiology of Play",
    "year": 2010,
    "venue": "Future Play",
-   "cites": 119,
+   "cites": 121,
    "workshop": false
   },
   {
@@ -2165,7 +2205,7 @@
    "title": "Correlation between Heart Rate, Electrodermal Activity and Player Experience in First-Person Shooter Games",
    "year": 2010,
    "venue": "Other conferences",
-   "cites": 464,
+   "cites": 468,
    "workshop": false
   },
   {
@@ -2213,7 +2253,7 @@
    "title": "Affective Ludology",
    "year": 2010,
    "venue": "Books and chapters",
-   "cites": 37,
+   "cites": 38,
    "workshop": false
   },
   {
@@ -2237,7 +2277,7 @@
    "title": "Electroencephalographic Assessment of Player Experience: A Pilot Study in Affective Ludology",
    "year": 2010,
    "venue": "Other conferences",
-   "cites": 173,
+   "cites": 175,
    "workshop": false
   },
   {
@@ -2253,7 +2293,7 @@
    "title": "Methods for Evaluating Gameplay Experience in a Serious Gaming Context",
    "year": 2010,
    "venue": "Other journals",
-   "cites": 258,
+   "cites": 262,
    "workshop": false
   },
   {
@@ -2261,7 +2301,7 @@
    "title": "More Than a Feeling: Measurement of Sonic User Experience and Psychophysiology in a First-Person Shooter Game",
    "year": 2010,
    "venue": "Interacting with Computers",
-   "cites": 390,
+   "cites": 396,
    "workshop": false
   },
   {
@@ -2285,7 +2325,7 @@
    "title": "Advanced Gaze Visualizations for Three-Dimensional Virtual Environments",
    "year": 2010,
    "venue": "Other conferences",
-   "cites": 105,
+   "cites": 107,
    "workshop": false
   },
   {
@@ -2301,7 +2341,7 @@
    "title": "Affective Ludology: Scientific Measurement of User Experience in Interactive Entertainment",
    "year": 2009,
    "venue": "Theses",
-   "cites": 210,
+   "cites": 213,
    "workshop": false
   },
   {
@@ -2349,7 +2389,7 @@
    "title": "Affective Ludology, Flow and Immersion in a First-Person Shooter: Measurement of Player Experience",
    "year": 2009,
    "venue": "Game studies",
-   "cites": 276,
+   "cites": 279,
    "workshop": false
   },
   {
@@ -2373,7 +2413,7 @@
    "title": "Sound and Immersion in the First-Person Shooter: Mixed Measurement of the Player's Sonic Experience",
    "year": 2008,
    "venue": "Other conferences",
-   "cites": 310,
+   "cites": 314,
    "workshop": false
   },
   {
@@ -2397,7 +2437,7 @@
    "title": "Flow and Immersion in First-Person Shooters: Measuring the Player's Gameplay Experience",
    "year": 2008,
    "venue": "Future Play",
-   "cites": 653,
+   "cites": 657,
    "workshop": false
   },
   {
@@ -2446,22 +2486,6 @@
    "year": 2004,
    "venue": "Other conferences",
    "cites": 7,
-   "workshop": false
-  },
-  {
-   "key": "smith2026practice",
-   "title": "The Practice Paradox: How Practice Negatively Impacts Players' Time-to-Quit and Frustration in Challenging Game Sections",
-   "year": 2026,
-   "venue": "PACM HCI (CHI PLAY)",
-   "cites": null,
-   "workshop": false
-  },
-  {
-   "key": "randelshofer2026glimpse",
-   "title": "Theory, Experience, and Instinct: A Glimpse Into AAA Game Processes and How UX Leaders Navigate Pre-Production",
-   "year": 2026,
-   "venue": "PACM HCI (CHI PLAY)",
-   "cites": null,
    "workshop": false
   }
  ]
